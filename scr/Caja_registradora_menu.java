@@ -3,6 +3,19 @@ package scr;
 import java.util.Scanner;
 
 public class Caja_registradora_menu {
+
+    
+    public int opcion_entrada; 
+    
+    public double precio_unitario;
+
+    public int cantidad_productos;
+
+    public double porcentaje_iva;
+
+    public double porcentaje_descuento;
+
+
     public  void menu_programa() {
 
     Scanner teclado = new Scanner(System.in);
@@ -10,16 +23,8 @@ public class Caja_registradora_menu {
 
     System.out.println("bienvenido al programa de caja registradora basica");
 
+    Caja_registradora_operaciones op = new Caja_registradora_operaciones();
 
-    int opcion_entrada; 
-    
-    double precio_unitario;
-
-    int cantidad_productos;
-
-    double porcentaje_iva;
-
-    double porcentaje_descuento;
 
 
     
@@ -60,6 +65,10 @@ public class Caja_registradora_menu {
             System.out.println("ingrese la cantidad de productos vendidos");
 
             cantidad_productos = teclado.nextInt();
+
+            double subtotal__2 = op.feature_calcular_subtotal(precio_unitario, cantidad_productos);
+
+            System.out.println("el subtotal es"+subtotal__2);
         }
 
         if (opcion_entrada == 2) {
