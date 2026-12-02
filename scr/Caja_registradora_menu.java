@@ -101,6 +101,8 @@ public class Caja_registradora_menu {
 
     System.out.println("cerrando programa...");
 
+    teclado.close();
+
 
 
     
