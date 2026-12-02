@@ -13,7 +13,7 @@ public class Caja_registradora_menu {
 
     int opcion_entrada; 
     
-    int precio_unitario;
+    double precio_unitario;
 
     int cantidad_productos;
 
