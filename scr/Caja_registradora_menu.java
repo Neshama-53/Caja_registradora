@@ -3,7 +3,7 @@ package scr;
 import java.util.Scanner;
 
 public class Caja_registradora_menu {
-    public static void main(String[] args) {
+    public  void menu_programa() {
 
     Scanner teclado = new Scanner(System.in);
 
