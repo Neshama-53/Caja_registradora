@@ -15,6 +15,8 @@ public class Caja_registradora_menu {
 
     public double porcentaje_descuento;
 
+    public double subtotal__2;
+
 
     public  void menu_programa() {
 
@@ -66,19 +68,43 @@ public class Caja_registradora_menu {
 
             cantidad_productos = teclado.nextInt();
 
-            double subtotal__2 = op.feature_calcular_subtotal(precio_unitario, cantidad_productos);
+            subtotal__2 = op.feature_calcular_subtotal(precio_unitario, cantidad_productos);
 
             System.out.println("el subtotal es"+subtotal__2);
         }
 
         if (opcion_entrada == 2) {
 
-            //aqui va el subtotal
+            System.out.println("selecciono la funcion de calcular iva, tenga en cuenta que debe haber calculado el subtotal");
 
-            System.out.println("ingrese el porcentaje de iva");
+            while (subtotal__2 <= 0) {
 
-            porcentaje_iva = teclado.nextDouble();
-        }
+            System.out.println("el subtotal es 0, por favor introduzca su precio unitario");
+
+            precio_unitario = teclado.nextDouble();
+
+            System.out.println("introduzca la cantidad de productos");
+
+            cantidad_productos = teclado.nextInt();
+
+            subtotal__2 = op.feature_calcular_subtotal(precio_unitario, cantidad_productos);
+
+            }
+
+
+           
+            double subtotal__2 = op.feature_calcular_subtotal(precio_unitario, cantidad_productos);
+
+            double iva_2 = op.feature_calcular_iva(subtotal__2);
+
+            System.out.println("el total de iva para la compra es"+iva_2);
+
+                
+                
+            }
+
+            
+        
 
         if (opcion_entrada == 3) {
 
