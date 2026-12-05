@@ -17,17 +17,20 @@ public class Caja_registradora_operaciones {
         return iva;
 
     }
- 
 
+     public double feature_calcular_descuento(double subtotal, double porcentaje_descuento) {
+
+     double descuento = subtotal * (porcentaje_descuento / 100.0);
+
+     return descuento;
+     }
+    
         
-        
-        
+}
 
-
-    }
-
+  
     
 
-    
+
     
 
