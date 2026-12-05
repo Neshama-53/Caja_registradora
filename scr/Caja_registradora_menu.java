@@ -108,27 +108,39 @@ public class Caja_registradora_menu {
 
         if (opcion_entrada == 3) {
 
-            //aqui va el subtotal
+                while (subtotal__2 <= 0) {
+
+                    System.out.println("el subtotal es 0, por favor introduzca su precio unitario");
+
+                    precio_unitario = teclado.nextDouble();
+
+                    System.out.println("introduzca la cantidad de productos");
+
+                    cantidad_productos = teclado.nextInt();
+
+                    subtotal__2 = op.feature_calcular_subtotal(precio_unitario, cantidad_productos);
+
+                }
 
             System.out.println("ingrese el porcentaje de descuento");
 
             porcentaje_descuento = teclado.nextDouble();
-            
+
+            double descuento_calculado = op.feature_calcular_descuento(subtotal__2, porcentaje_descuento);
+
+            double subtotal_con_descuento = subtotal__2 - descuento_calculado;
+
+            System.out.println("el descuento es " + descuento_calculado);
+        
+            System.out.println("el subtotal con descuento es " + subtotal_con_descuento);
+        
         }
 
         if (opcion_entrada == 4) {
 
-            //aqui va subtotal
-
-            // no se si aqui se refiere con valor de iva si el porcentaje o el total del precio con iva
-
-            // valor del descuento total
-
-            
-            
         }
-         
 
+         
         
    
 
