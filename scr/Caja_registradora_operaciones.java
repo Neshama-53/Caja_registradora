@@ -24,6 +24,16 @@ public class Caja_registradora_operaciones {
 
      return descuento;
      }
+
+   
+
+     public double feature_calcular_total_final(double subtotal, double descuento_calculado, double iva_calculado) {
+
+     double total_final = subtotal - descuento_calculado + iva_calculado;
+
+     return total_final;
+
+     }
     
         
 }

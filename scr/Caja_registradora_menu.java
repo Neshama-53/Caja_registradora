@@ -17,6 +17,8 @@ public class Caja_registradora_menu {
 
     public double subtotal__2;
 
+    public double subtotal_con_descuento;
+
 
     public  void menu_programa() {
 
@@ -128,7 +130,7 @@ public class Caja_registradora_menu {
 
             double descuento_calculado = op.feature_calcular_descuento(subtotal__2, porcentaje_descuento);
 
-            double subtotal_con_descuento = subtotal__2 - descuento_calculado;
+            subtotal_con_descuento = subtotal__2 - descuento_calculado;
 
             System.out.println("el descuento es " + descuento_calculado);
         
@@ -137,6 +139,36 @@ public class Caja_registradora_menu {
         }
 
         if (opcion_entrada == 4) {
+
+            while (subtotal__2 <= 0) {
+
+            System.out.println("el subtotal es 0, por favor introduzca su precio unitario");
+
+                precio_unitario = teclado.nextDouble();
+
+                System.out.println("introduzca la cantidad de productos");
+
+                cantidad_productos = teclado.nextInt();
+
+                subtotal__2 = op.feature_calcular_subtotal(precio_unitario, cantidad_productos);
+
+                }
+
+        System.out.println("ingrese el porcentaje de descuento");
+
+        porcentaje_descuento = teclado.nextDouble();
+
+        double iva_calculado = op.feature_calcular_iva(subtotal__2);
+
+        double descuento_calculado = op.feature_calcular_descuento(subtotal__2, porcentaje_descuento);
+
+        double total_final = op.feature_calcular_total_final(subtotal__2, descuento_calculado, iva_calculado);
+
+        System.out.println("el valor del IVA es " + iva_calculado);
+
+        System.out.println("el valor del descuento es " + descuento_calculado);
+
+        System.out.println("el total final a pagar es " + total_final);
 
         }
 
